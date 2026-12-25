@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NSCT Part B Prompt Writing Practice &amp; 30-Minute Mock</title>
+  <meta name="description" content="Prepare for the HEC NSCT 2027 Part B prompt-writing task. Draft a technical prompt for a realistic scenario, take a timed mock, and review with a practice rubric.">
+  <link rel="canonical" href="__SITE__/prompt-lab/">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/tutor.js" defer></script>
+  <script src="/prompt-lab/lab.js" defer></script>
+</head>
+<body>
+<!-- site-nav -->
+<main class="lab" id="main">
+  <h1>Prompt <em>Lab</em></h1>
+  <p class="muted">Practice Part B with one computing scenario, one plain-text prompt, and a rubric for reviewing your work.</p>
+  <div class="lab-actions row-actions">
+    <div class="field"><label for="scenario">Scenario</label><select id="scenario">
+      <option value="sailaab">Sailaab Alert · Flood early warning</option>
+      <option value="shuttle">CampusLink · Accessible shuttle service</option>
+    </select></div>
+    <div class="field"><label for="mode">Practice mode</label><select id="mode">
+      <option value="guided">Guided practice</option>
+      <option value="mock">30-minute mock</option>
+    </select></div>
+  </div>
+  <div class="lab-grid">
+    <section class="panel" aria-labelledby="scenario-title">
+      <h2 id="scenario-title">Scenario brief</h2>
+      <p id="brief"></p>
+      <h3>Your task</h3>
+      <p>Write a prompt that asks an AI assistant to investigate the problem and develop a justified design. Aim for 300–600 words. Ask for the outputs and evidence you would need to evaluate the design.</p>
+      <details id="guidance">
+        <summary>Planning checklist</summary>
+        <ul>
+          <li>Set a role and goal. Ask the assistant to distinguish facts, assumptions, and missing evidence.</li>
+          <li>Request models, dependencies, and justified tools. Explain how to handle tool limits or adapt standards.</li>
+          <li>Identify competing requirements, affected stakeholders, and a way to decide trade-offs.</li>
+          <li>Ask for a feasible design, fallback channels, and measurable tests under the given resource limits.</li>
+          <li>Include accessibility, privacy, operational risks, and social and environmental effects.</li>
+          <li>Specify deliverables and how to verify them.</li>
+        </ul>
+      </details>
+      <p><a href="https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf#page=7">Read HEC’s Part B specification ↗</a></p>
+    </section>
+    <div>
+      <section class="panel" aria-labelledby="draft-title">
+        <h2 id="draft-title">Your draft</h2>
+        <div class="lab-meta"><span id="words">0 words</span><span id="clock" class="lab-clock" hidden></span></div>
+        <p id="draft-status" class="muted" role="status"></p>
+        <div class="field">
+          <label for="draft">Write your prompt</label>
+          <textarea id="draft" maxlength="14000" spellcheck="true" placeholder="Give the assistant a role and describe what you need it to do."></textarea>
+        </div>
+        <div class="row-actions lab-actions">
+          <button class="button" id="start" type="button" hidden>Start 30-minute mock</button>
+          <button class="button" id="submit" type="button">Submit for review</button>
+          <button class="button secondary" id="revise" type="button" hidden>Revise draft</button>
+          <button class="button secondary" id="reset" type="button">Reset attempt</button>
+        </div>
+      </section>
+      <section class="panel" id="review" aria-labelledby="review-title" hidden>
+        <h2 id="review-title" tabindex="-1">Review your prompt</h2>
+        <p>Find a sentence in your draft that supports each level you choose. Give credit for a specific request the assistant could act on.</p>
+        <div id="rubric"></div>
+        <p id="estimate" role="status"></p>
+        <details><summary>Compare a weak and stronger instruction</summary>
+          <p id="weak"></p><p id="strong"></p>
+        </details>
+        <div class="row-actions lab-actions">
+          <button class="button secondary" id="ai-settings" type="button">AI settings</button>
+          <button class="button" id="ai-review" type="button">Request AI feedback</button>
+        </div>
+        <div class="study-output" id="ai-output" role="status"></div>
+      </section>
+    </div>
+  </div>
+  <noscript><p>Enable JavaScript for the writing workspace and mock timer.</p></noscript>
+  <section class="home-section">
+    <h2>How to practice for NSCT Part B</h2>
+    <p>Read the scenario and write a plain-text prompt that asks an AI assistant for a justified design. Include the role, constraints, trade-offs, and how the proposed solution should be tested. Use guided mode for a checklist or take a 30-minute mock, then assess your draft against the rubric.</p>
+    <p><a href="/nsct-2027/">See the 2027 NSCT paper format</a> or <a href="/practice/">practice Part A MCQs</a>.</p>
+  </section>
+</main>
+<footer>Independent NSCT study site. Prompt Lab estimates are for practice.</footer>
+</body>
+</html>

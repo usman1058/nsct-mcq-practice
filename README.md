@@ -62,4 +62,3 @@ Use the canonical custom domain for Search Console when one is configured, rathe
 ## Privacy and API keys
 
 AI provider keys are entered by the visitor and held in page memory; they are cleared when the page is reloaded or left. Requests to the optional tutor are sent to the selected AI provider. Do not commit API keys or production secrets to this repository.
-

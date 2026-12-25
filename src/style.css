@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap");
+
+:root {
+  color-scheme: light;
+  --bg: #f8f3e9;
+  --card: #ffffff;
+  --header: #ffffff;
+  --ink: #24243a;
+  --mute: #545365;
+  --line: #ded8ce;
+  --accent: #443296;
+  --soft: #eee9fa;
+  --hi: #e7ddad;
+  --ok: #146444;
+  --okbg: #e1f3e9;
+  --no: #a82d42;
+  --nobg: #fae8eb;
+  --d: "Instrument Serif", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+  --radius: 14px;
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+body {margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 var(--sans)}
+h1, h2, h3 {font-family: var(--d); font-weight: 400; line-height: 1.04; letter-spacing: -.015em}
+h1 {font-size: clamp(43px, 7vw, 76px); margin: .35em 0}
+h2 {font-size: clamp(29px, 4vw, 42px); margin: .8em 0 .35em}
+h3 {font-size: 26px; margin: 0 0 .4em}
+p {margin: .7em 0}
+a {color: var(--accent); text-underline-offset: .2em}
+button, textarea, input, select {font: inherit; color: inherit}
+button, summary {cursor: pointer}
+:focus-visible {outline: 3px solid var(--accent); outline-offset: 3px}
+button:disabled {cursor: default; opacity: .62}
+main, footer {width: min(100%, 900px); margin-inline: auto; padding: 20px 24px}
+main {min-height: 55vh}
+footer {color: var(--mute); border-top: 1px solid var(--line); font-size: 14px; margin-top: 40px}
+.skip-link {position: fixed; inset: 8px auto auto 8px; z-index: 12; transform: translateY(-160%); background: var(--card); padding: 8px 12px}
+.skip-link:focus {transform: translateY(0)}
+.site-header {background: var(--header); border-bottom: 1px solid var(--line)}
+.site-header-inner {width: min(100%, 1160px); margin: auto; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center}
+.brand {display: inline-flex; align-items: center; gap: 9px; font-weight: 700; color: var(--ink); text-decoration: none}
+.brand-mark {display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: white; background: var(--accent); font: italic 25px/1 var(--d)}
+.site-header nav {display: flex; flex-wrap: wrap; gap: 2px 6px}
+.site-header nav a {display: grid; place-items: center; min-height: 44px; color: var(--mute); font-size: 14px; font-weight: 700; padding: 6px 10px; text-decoration: none; border-radius: 8px}
+.site-header nav a:hover, .site-header nav [aria-current] {color: var(--accent); background: var(--soft)}
+.nav-short {display: none}
+.card, .panel {background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 12px 0}
+a.card {display: block; text-decoration: none; color: var(--ink)}
+a.card:hover {border-color: var(--accent)}
+.card h2 {margin: 0 0 6px; font-size: 28px}
+.card.q h3 {font: 700 17px/1.5 var(--sans); margin: 0 0 10px}
+.card.q ol {padding-inline-start: 25px; margin-block: 0 10px}
+.card.q li {padding: 3px 0; overflow-wrap: anywhere}
+.card.q details {border-top: 1px solid var(--line); padding-top: 9px}
+summary {color: var(--accent); font-weight: 700}
+.cta, .button {
+  display: inline-flex; justify-content: center; align-items: center; min-height: 44px;
+  padding: 10px 18px; border: 1px solid transparent; border-radius: 10px;
+  text-decoration: none; background: var(--accent); color: var(--card); font-weight: 700;
+}
+.cta-outline, .button.secondary {background: var(--soft); color: var(--ink); border-color: var(--line)}
+.cta:hover, .button:hover {text-decoration: underline}
+.muted {color: var(--mute)}
+.row-actions {display: flex; align-items: center; flex-wrap: wrap; gap: 8px}
+.field {display: grid; gap: 5px}
+.field label {font-weight: 700}
+.field input, .field textarea, .field select {
+  width: 100%; border: 1px solid var(--line); border-radius: 9px; background: var(--card);
+  color: var(--ink); padding: 10px 12px;
+}
+.field textarea {resize: vertical}
+.home {width: min(100%, 1160px); padding-top: 34px}
+.home-intro {margin: 8px 0 24px}
+.home-intro h1 {font-size: clamp(44px, 7vw, 84px); margin: 0; line-height: .98}
+.home-intro h1 em {color: var(--accent); font-weight: 400}
+.home-intro p {color: var(--mute); margin: 8px 0 0}
+.study-launchers {display: grid; gap: 10px; grid-template-columns: repeat(3,minmax(0,1fr))}
+.study-launcher {
+  --tile: #eee9fa; --tile-ink: #443296;
+  display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px;
+  align-items: center; min-height: 98px; padding: 14px; border-radius: var(--radius);
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none;
+}
+.study-launcher:hover {border-color: var(--accent)}
+.study-launcher strong {display: block; font-size: 17px; line-height: 1.25}
+.study-launcher small {display: block; margin-top: 3px; font-size: 13px; color: var(--mute); line-height: 1.35}
+.launch-symbol {width: 44px; height: 44px; display: grid; place-items: center; background: var(--tile); color: var(--tile-ink); border-radius: 10px; font: 700 23px/1 var(--sans)}
+.launch-arrow {font-size: 25px; color: var(--accent)}
+.voice-launcher {--tile: #e3eef9; --tile-ink: #24506c}
+.prompt-launcher {--tile: #faeadc; --tile-ink: #85460e}
+.exam-strip {display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 16px; margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none}
+.exam-strip:hover {border-color: var(--accent)}
+.exam-strip > span {font-size: 14px; color: var(--mute)}
+.exam-dot {margin-inline: 2px}
+.home-grid {display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px}
+.home-grid .card {margin: 0}
+.home-grid h3 {font-size: 25px; margin: 0 0 8px}
+.home-grid .card {font-size: 14px}
+.home-section {margin-top: 36px}
+.lab {width: min(100%, 1120px)}
+.lab h1 {margin-bottom: 6px}
+.lab-grid {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 18px; align-items: start}
+.lab-grid .panel {margin-top: 0; min-width: 0}
+.lab .panel h2 {margin-top: 0; font-size: 33px}
+.lab-actions {margin: 18px 0}
+.lab-clock {font-variant-numeric: tabular-nums; font-weight: 700}
+.lab-meta {display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; font-size: 14px; color: var(--mute); margin: 8px 0}
+.lab textarea {min-height: 330px; line-height: 1.65}
+.lab details {margin-top: 12px}
+.rubric-row {display: grid; gap: 4px; padding: 12px 0; border-top: 1px solid var(--line)}
+.rubric-row select {max-width: 100%}
+.study-output {white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 10px}
+dialog {width: min(92vw, 560px); max-height: 90vh; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px}
+dialog::backdrop {background: #102b23a8}
+dialog h2 {margin-top: 0}
+@media (max-width: 740px) {
+  main, footer, .site-header-inner {padding-inline: 16px}
+  .home {padding-top: 18px}
+  .lab-grid, .study-launchers {grid-template-columns: 1fr}
+  .study-launcher {min-height: 72px; padding-block: 10px}
+  .home-grid {grid-template-columns: repeat(2, minmax(0,1fr))}
+}
+@media (max-width: 550px) {
+  .site-header-inner {display: grid; gap: 5px; padding-top: 9px; padding-bottom: 5px}
+  .site-header nav {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 2px}
+  .site-header nav a {padding-inline: 3px; font-size: 12px}
+  .nav-long {display: none}
+  .nav-short {display: inline}
+  .home-intro {margin-bottom: 15px}
+  .home-intro h1 {font-size: clamp(41px, 11vw, 59px)}
+  .home-grid {grid-template-columns: 1fr}
+  .home-section {margin-top: 26px}
+  .exam-strip {grid-template-columns: 1fr auto; gap: 0 8px}
+  .exam-strip > span:nth-child(2) {grid-row: 2}
+  .exam-strip > span:last-child {grid-area: 1 / 2 / 3 / 3}
+}

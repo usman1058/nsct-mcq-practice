@@ -1,0 +1,6 @@
+{
+ "buildCommand": "node build.js",
+ "outputDirectory": "public",
+ "functions": {"api/tutor.js": {"maxDuration": 30}},
+ "trailingSlash": true
+}

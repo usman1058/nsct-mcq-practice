@@ -1,0 +1,10 @@
+{
+ "name": "nsct-mcq-practice",
+ "private": true,
+ "scripts": {
+  "build": "node build.js"
+ },
+ "dependencies": {
+  "@neondatabase/serverless": "^1.0.0"
+ }
+}
